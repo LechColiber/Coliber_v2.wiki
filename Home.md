@@ -1,0 +1,7 @@
+Witamy na wiki Libramy (Co-liber)!
+
+Poszukujemy wolontariuszy do współpracy w naszym projekcie open source „LibRama”. Nasz projekt jest to system do zarządzania biblioteką zarówno publiczną, szkolną, naukową, firmową jak również prywatną. Chcemy rozszerzyć istniejący już system o dodatkowe funkcjonalności. Nie startujemy od zera ale mamy źródła jednego z najstarszych w Polsce istniejących systemów komercyjnych: Co-liber. 
+Oczekujemy od kandydatów wielu różnych umiejętności a przede wszystkim chęci uczestnictwa, w mam nadzieję ciekawym projekcie. Ponieważ system istniejący jest zbudowany z wykorzystaniem technologii Microsoft więc będziemy poszukiwać tych, którzy się na nich znają lub chcą je poznać. Poszukujemy Analityków Biznesowych (bibliotekarzy, archiwistów), Analityków Systemowych, Projektantów, Testerów, Programistów .NET (C#, VB. NET, ASP), Projektantów i Programistów SQL (póki co TSQL).
+Jeśli jesteś zainteresowany współpracą w projekcie open source i chcesz dołożyć swoją cegiełkę do rozwoju i ulepszania LibRam-y, zapraszamy do wysłania swojego CV i próbki swojego dorobku na [lechbakcoliber@gmail.com](mailto:lechbakcoliber@gmail.com). Źródła są już na GitHub-ie https://github.com/LechColiber/Coliber_v2
+Więcej powoli będę uzupełniał na https://github.com/LechColiber/Coliber_v2/wiki lub na Azure. Czekamy na Twoją aplikację! Razem możemy zrobić coś wspaniałego.
+Lech Bąk
